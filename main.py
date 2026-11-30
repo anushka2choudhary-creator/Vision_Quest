@@ -49,6 +49,7 @@ from data_loader import load_all_data       # noqa: E402
 from sim import PortSim                     # noqa: E402
 
 flask_app = Flask(__name__, template_folder="templates", static_folder="static")
+app = flask_app
 flask_app.json.sort_keys = False   # keep JSON column order in the Team Data tables
 sim = PortSim()
 SHIP_SIZES = ["small", "medium", "large"]   # matches data/port_data.csv
